@@ -17,7 +17,7 @@ jobs:
         uses: softprops/action-gh-release@v1
         with:
           tag_name: latest
-          name: latest
+          name: Latest
           files: project.zip
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
